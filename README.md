@@ -1,5 +1,7 @@
 # Why don't customers come back?
 
+![Power BI customer retention dashboard](dashboard.png)
+
 Customer retention analysis of the [Olist Brazilian e-commerce dataset](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce), using PostgreSQL and Power BI.
 
 ## Project files
